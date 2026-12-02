@@ -1,5 +1,6 @@
 # Puzzle inputs are not meant to be shared publicly
 input*.txt
+puzzle_input.txt
 inputs/
 
 .DS_Store
