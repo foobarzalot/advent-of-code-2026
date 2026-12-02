@@ -1,0 +1,5 @@
+# Puzzle inputs are not meant to be shared publicly
+input*.txt
+inputs/
+
+.DS_Store
